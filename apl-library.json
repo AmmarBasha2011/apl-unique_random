@@ -1,0 +1,20 @@
+{
+  "name": "unique_random",
+  "package": "unique_random",
+  "version": "1.0.0",
+  "title": "مكتبة unique_random — مكتبة unique_random للغة APL للغة APL",
+  "description": "مكتبة unique_random للغة APL. كلمات عربية للغة APL تلف حزمة unique_random.",
+  "entry": "unique_random_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unique_random"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unique_random"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unique_random"
+}
